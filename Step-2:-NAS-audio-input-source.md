@@ -1,6 +1,6 @@
 # Audio input source
 
-1. AC'97 Codec
+## AC'97 Codec
 
 * Audio input
 
@@ -14,7 +14,7 @@
 ** KspikesGen (GSpk./S)
 ** Max Spike Rate: (KSpk./s)
 
-2. I2S Audio ADC
+## I2S Audio ADC
 
 * Select Spikes Generator Settings
 
@@ -23,7 +23,7 @@
 ** KspikesGen (GSpk./S)
 ** Max Spike Rate: (KSpk./s) 
 
-3. PDM microphones
+## PDM microphones
 
 * PDM settings
 
@@ -40,6 +40,6 @@
 ** Cut-off Freq. (Hz)
 ** Gain (dB)
 
-4. I2S Audio ADC + PDM microphones
+## I2S Audio ADC + PDM microphones
 
 * This option contains all the parameters listed before in 2 and 3.
