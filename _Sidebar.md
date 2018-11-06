@@ -5,7 +5,7 @@
 **Getting Started on Windows**
 
 * [Installing software dependencies](https://github.com/RTC-research-group/OpenNAS/wiki/Installing-software-dependencies)
-* [Download the latest version]()
+* [Download the latest version](https://github.com/RTC-research-group/OpenNAS/wiki/Download-the-latest-version)
 
 **Running OpenNAS**
 
