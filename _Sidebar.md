@@ -12,7 +12,7 @@
 * [OpenNAS wizard quick view]()
 * [Step 1: NAS commons settings]()
 * [Step 2: NAS audio input source]()
-* [Step 3]: NAS processing architecture]()
-* [Step 4]: NAS neuromorphic output interface]()
-* [Step 5]: NAS destination folder]()
+* [Step 3: NAS processing architecture]()
+* [Step 4: NAS neuromorphic output interface]()
+* [Step 5: NAS destination folder]()
 
