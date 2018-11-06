@@ -3,5 +3,16 @@
 * [Home](https://github.com/RTC-research-group/OpenNAS/wiki)
 
 **Getting Started on Windows**
-*[Installing software dependencies](https://github.com/RTC-research-group/OpenNAS/wiki/Installing-software-dependencies)
+
+* [Installing software dependencies](https://github.com/RTC-research-group/OpenNAS/wiki/Installing-software-dependencies)
+* [Download the latest version]()
+
+**Running OpenNAS**
+
+* [OpenNAS wizard quick view]()
+* [Step 1: NAS commons settings]()
+* [Step 2: NAS audio input source]()
+* [Step 3]: NAS processing architecture]()
+* [Step 4]: NAS neuromorphic output interface]()
+* [Step 5]: NAS destination folder]()
 
