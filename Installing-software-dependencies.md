@@ -2,15 +2,20 @@
 
 ## Microsoft Windows
 
-* **Microsft Windows OS**: Since the OpenNAS software has been developed by using Microsoft software tools, a Microsoft Windows OS installation is required to run the OpenNAS (version 7 or latest). If you are not a Microsoft Windows user, a Virtual Machine could be useful to you.
+Since the OpenNAS software has been developed by using Microsoft software tools, a Microsoft Windows OS installation is required to run the OpenNAS (version 7 or latest). If you are not a Microsoft Windows user, a Virtual Machine could be useful to you.
+In addition, some features of the OpenNAS software requires to have installed a specific framework version.
 
-* **Microsft .NET Framework 4.5**: Some features of the OpenNAS software requires to have installed a specific framework version. In this case, the .NET Framework 4.5 or latest is needed. Click [here](https://www.microsoft.com/en-US/download/details.aspx?id=30653) to go to Microsoft Download Center.
+* **Microsft Windows OS**: Windows 7, 8 or 10. Windows XP is not supported.
+
+* **Microsft .NET Framework**: .NET Framework 4.5 or latest is needed. Click [here](https://www.microsoft.com/en-US/download/details.aspx?id=30653) to go to Microsoft Download Center. There, select the language and then click on the "Download" button. Once downloaded, the user has to install it manually.
 
 # Optional
 
 ## Microsoft Windows
 
-* **Microsoft Visual Studio Community**: To contribute to OpenNAS project development, and due to the Microsoft Visual Studio Community was used to implement the OpenNAS software, you will need to download and install the Visual Studio Community, version 2015 or latest. Click [here](https://visualstudio.microsoft.com/es/vs/community/) to go to Visual Studio website.
+To contribute to OpenNAS project development, and due to the Microsoft Visual Studio Community was used to implement the OpenNAS software, you will need to download and install the Visual Studio Community.
+
+* **Microsoft Visual Studio Community**: Version 2015 or latest. Click [here](https://visualstudio.microsoft.com/es/vs/community/) to go to Visual Studio website. Once there, the user just needs to click on "Download VS Community 2017" and to install it. If you prefer an older version of the Visual Studio Community, please click [here](https://visualstudio.microsoft.com/es/vs/older-downloads/) to go to "Visual Studio Older Versions" website. 
 
 ## Xilinx tools
 
