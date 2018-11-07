@@ -19,8 +19,10 @@ To contribute to OpenNAS project development, and due to the Microsoft Visual St
 
 ## Xilinx tools
 
-* **Xilinx ISE**: Click [here](https://www.xilinx.com/support/download/index.html/content/xilinx/en/downloadNav/design-tools/v2012_4---14_7.html) to go to Xilinx Downloads website. Once there, scroll down and search "ISE Design Suite - 14.7 Full Product Installation" section. Then, click on "Full DVD Single File Download Image" link, and the download will start.
+One of the main advantage that OpenNAS provides us is the capability to automatically generate the NAS VHDL files in which parameters' values set by the user through the wizard have been updated. When generated, the NAS design has to be synthesized and implemented according to a target FPGA chip. The final result after those steps is the generation of a new file which is ready to be loaded into the FPGA-based board. To carry out this process, a specific toolset provided by the FPGA chip manufacturer is required. In our case, Xilinx FPGA chips have been selected.
 
-* **Xilinx Vivado**: Click [here](https://www.xilinx.com/support/download/index.html/content/xilinx/en/downloadNav/vivado-design-tools.html) to go to Xilinx Downloads website.
+* **Xilinx ISE**: Version 14.7. Click [here](https://www.xilinx.com/support/download/index.html/content/xilinx/en/downloadNav/design-tools/v2012_4---14_7.html) to go to the Xilinx Downloads website. Once there, scroll down and search "ISE Design Suite - 14.7 Full Product Installation" section. Then, click on "Full DVD Single File Download Image" link, and the download will start.
+
+* **Xilinx Vivado**: Any version. Click [here](https://www.xilinx.com/support/download/index.html/content/xilinx/en/downloadNav/vivado-design-tools.html) to go to the Xilinx Downloads website.
 
 * **Xilinx iMPACT**: Click [here](https://www.xilinx.com/support/download/index.html/content/xilinx/en/downloadNav/design-tools/v2012_4---14_7.html) to go to Xilinx Downloads website. Once there, scroll down and search "Lab Tools - 14.7 Utilities" section. Then, click on "Windows 7/XP/Server and Linux" link, and the download will start.
