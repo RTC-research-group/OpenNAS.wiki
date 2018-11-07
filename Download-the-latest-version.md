@@ -1,6 +1,6 @@
 # Download and run OpenNAS!
 
-To obtain the OpenNAS software is easy! Navigate to the [OpenNAS releases](https://github.com/RTC-research-group/OpenNAS/releases) website and download the latest release. Then,
+To obtain the OpenNAS software is easy! Navigate to the [OpenNAS releases](https://github.com/RTC-research-group/OpenNAS/releases) website and download the latest release. Then, the user has to click on the "Source Code" link and the download will start.
 
 ![Download OpenNAS repository](https://github.com/RTC-research-group/OpenNAS/blob/master/OpenNAS/Wiki_files/Images/Img_download_repo.png)
 
