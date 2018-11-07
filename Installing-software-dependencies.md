@@ -17,9 +17,13 @@ To contribute to OpenNAS project development, and due to the Microsoft Visual St
 
 * **Microsoft Visual Studio Community**: Version 2015 or latest. Click [here](https://visualstudio.microsoft.com/es/vs/community/) to go to Visual Studio website. Once there, the user just needs to click on "Download VS Community 2017" and to install it. If you prefer an older version of the Visual Studio Community, please click [here](https://visualstudio.microsoft.com/es/vs/older-downloads/) to go to "Visual Studio Older Versions" website. 
 
-## Xilinx tools
+## FPGA tools
 
-One of the main advantage that OpenNAS provides us is the capability to automatically generate the NAS VHDL files in which parameters' values set by the user through the wizard have been updated. When generated, the NAS design has to be synthesized and implemented according to a target FPGA chip. The final result after those steps is the generation of a new file which is ready to be loaded into the FPGA-based board. To carry out this process, a specific toolset provided by the FPGA chip manufacturer is required. In our case, Xilinx FPGA chips have been selected.
+One of the main advantage that OpenNAS provides us is the capability to automatically generate the NAS VHDL files in which parameters' values set by the user through the wizard have been updated. When generated, the NAS design has to be synthesized and implemented according to a target FPGA chip. The final result after those steps is the generation of a new file which is ready to be loaded into the FPGA-based board. To carry out this process, a specific toolset provided by the FPGA chip manufacturer is required. In our case, Xilinx FPGA chips have been selected. But we are working to provide support to Intel FPGA chips.
+
+### Xilinx tools
+
+**WARNING: depends on your FPGA chip, please select to install either ISE or Vivado.**
 
 * **Xilinx ISE**: Version 14.7. Click [here](https://www.xilinx.com/support/download/index.html/content/xilinx/en/downloadNav/design-tools/v2012_4---14_7.html) to go to the Xilinx Downloads website. Once there, scroll down and search "ISE Design Suite - 14.7 Full Product Installation" section. Then, click on "Full DVD Single File Download Image" link, and the download will start.
 
