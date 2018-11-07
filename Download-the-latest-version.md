@@ -6,6 +6,8 @@ To obtain the OpenNAS software is easy! Navigate to the [OpenNAS releases](https
 
 ![OpenNAS tool usage flow](https://github.com/RTC-research-group/OpenNAS/blob/master/OpenNAS/Wiki_files/Images/Img_tool_flow.png)
 
+
+
 ## Latest version features
 
 ### v1.0.0
