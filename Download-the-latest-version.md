@@ -1,19 +1,38 @@
 # Download OpenNAS
 
 ## Go to the RTC GitHub repository
-To obtain the OpenNAS software is easy! Navigate to the [OpenNAS releases](https://github.com/RTC-research-group/OpenNAS/releases) website and download the latest release. Then, the user has to click on the "Source Code" link and the download will start.
+
+The Robotic and Technology of Computers Lab. (RTC) has its own [GitHub website](https://github.com/RTC-research-group), in which you could find all of our projects' repositories. Apart from OpenNAS tool, others neuromorphic software application can be downloaded. Just take a quick look, maybe some of them will be useful to you.
+
+To obtain the OpenNAS software is easy! Go to the [OpenNAS GitHub repository](https://github.com/RTC-research-group/OpenNAS) website.
 
 ## Download the latest release
 
+If you just want to use OpenNAS software, then go to the [OpenNAS releases](https://github.com/RTC-research-group/OpenNAS/releases) website and download the latest version uploaded, which will be indicated by mean of a green square containing the text "Latest release". It will be downloaded only the OpenNAS executable file and the files needed to run it.
+
+IMAGE
+
 ## Clone or download the repository
+
+However, if you want to check the source code, to modify it, or to contribute, you will need to clone or download the OpenNAS project. Go to the [OpenNAS GitHub repository](https://github.com/RTC-research-group/OpenNAS). There, click on the button "Clone or download", on the left of the website. 
 
 ![Download OpenNAS repository](https://github.com/RTC-research-group/OpenNAS/blob/master/OpenNAS/Wiki_files/Images/Img_download_repo.png)
 
+The user can also clone the OpenNAS repository by mean of the command console using the next command:
+
+`git clone https://github.com/RTC-research-group/OpenNAS.git`
+
+In the end, you will have the source code of the OpenNAS software application and the NAS' VHDL original files.
+
 # Running OpenNAS!
 
-## Executing OpenNAS application
+## Executing the OpenNAS application
+
+When the download had been finished, extract all the files from the .zip file and finally search and execute the OpenNAS executable file (OpenNAS.exe). The OpenNAS welcome screen should appear.
 
 ## Opening OpenNAS VisualStudio project
+
+After downloading/cloning the repository, the user must decompress it. Then, you can find three elements on the OpenNAS folder. The OpenNAS folder, where the source code is; the Wiki files folder, where the wiki's pictures and the user manual are; and the OpenNAS.sln VisualStudio solution. To run the OpenNAS application, click on the "Start" button. Then, the OpenNAS welcome screen should appear.
 
 # OpenNAS usage flow
 
