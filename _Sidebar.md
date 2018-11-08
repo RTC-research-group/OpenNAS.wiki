@@ -6,6 +6,7 @@
 
 * [Installing software dependencies](https://github.com/RTC-research-group/OpenNAS/wiki/Installing-software-dependencies)
 * [Download the latest version](https://github.com/RTC-research-group/OpenNAS/wiki/Download-the-latest-version)
+* [FAQs](https://github.com/RTC-research-group/OpenNAS/wiki/FAQs)
 
 **Running OpenNAS**
 
