@@ -34,6 +34,12 @@ When the download had been finished, extract all the files from the .zip file an
 
 After downloading/cloning the repository, the user must decompress it. Then, you can find three elements on the OpenNAS folder. The OpenNAS folder, where the source code is; the Wiki files folder, where the wiki's pictures and the user manual are; and the OpenNAS.sln VisualStudio solution. To run the OpenNAS application, click on the "Start" button. Then, the OpenNAS welcome screen should appear.
 
+![OpenNAS repository content](https://github.com/RTC-research-group/OpenNAS/blob/master/OpenNAS/Wiki_files/Images/Img_repo_cloned.png)
+
 # OpenNAS usage flow
+
+Summarizing, OpenNAS is an **open source software** application which acts as VHDL-based Neuromorphic Auditory Sensor (NAS) code generator, allowing the user to obtain the necessary files to create a **open hardware** VHDL project for FPGA by following a friendly five-steps wizard.
+
+Next image shows the OpenNAS usage flow from the RTC GitHub website to the .bit FPGA programming file generation:
 
 ![OpenNAS tool usage flow](https://github.com/RTC-research-group/OpenNAS/blob/master/OpenNAS/Wiki_files/Images/Img_tool_flow.png)
