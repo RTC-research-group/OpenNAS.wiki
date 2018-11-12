@@ -31,7 +31,7 @@ The AC'97 codec is mounted on a Virtex5-based board which was used at the beginn
 
 ## I2S Audio ADC
 
-PDM microphones - Line-in input audio board
+Inter-IC Sound (I2S) is a serial bus interface standard used for connecting digital audio devices. The NAS supports this bus interface, allowing the user to design its own audio input board by using an ADC that implements the I2S bus. 
 
 ### Select Spikes Generator Settings
 
@@ -55,8 +55,9 @@ PDM microphones - Line-in input audio board
 ### Anti-Aliasing SLPF Settings
 
 * **Cut-off Freq. (Hz)**:
-*** Gain (dB)**:
+* **Gain (dB)**:
 
 ## I2S Audio ADC + PDM microphones
 
-* This option contains all the parameters listed before in 2 and 3.
+In our case, we designed an [audio interface board](http://www.t-cober.es/pdf/neuromorphicproducts.pdf), which mounts a pair of PDM microphones and an audio ADC with I2S interface along with a stereo line-in connector. The user can select the audio input interface in real-time between either the audio ADC or the PDM microphones by mean of a jumper placed on the board. This option is an advantage, due to the user does not need to work with two different versions of the NAS to have two differents audion input interface. This way, the user spends less time.
+This option contains all the parameters listed before in 2 and 3. 
