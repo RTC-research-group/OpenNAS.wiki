@@ -13,12 +13,14 @@ This parameter is used to generate the constraints file correctly (according to 
 
 ## NAS type
 
-
+This parameter indicates if the NAS has either one or two "ears". For some applications, as pure tone classification, monaural NAS is enough. However, for sound source localization applications, a binaural NAS is needed to calculate the difference between the two ears' input audio signals.
 
 1. **MONO**: to generate a monaural NAS. In this case, the left ear is used.
 2. **STEREO**: to generate a binaural NAS.
 
 ## NAS number of frequency channels
+
+
 
 * Minimum: 2.
 * Maximum: 512.
@@ -26,7 +28,8 @@ This parameter is used to generate the constraints file correctly (according to 
 
 ## NAS clock frequency
 
-* Depend on your target FPGA-based board.
+Depend on your target FPGA-based board.
+
 * AERNODE: **50 MHz**.
 * ZTEX: **48 MHz**.
 * SOCDOCK: **100 MHz**.
