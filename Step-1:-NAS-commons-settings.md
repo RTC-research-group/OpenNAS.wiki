@@ -33,4 +33,5 @@ Depend on your target FPGA-based board.
 * AERNODE: **50 MHz**.
 * ZTEX: **48 MHz**.
 * SOCDOCK: **100 MHz**.
-* OTHER: unknown. The user **MUST** set this parameter properly. Otherwise, the NAS could not work as expected.
+
+If the user selects "OTHER" in NAS Chip field, the user **MUST** set this parameter properly. Otherwise, the NAS could not work as expected.
