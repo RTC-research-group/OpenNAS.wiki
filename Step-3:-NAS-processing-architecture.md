@@ -1,8 +1,7 @@
 # Summary
 
-# Processing architecture
+# Select NAS architecture
 
-## Select NAS architecture
 1. Cascade SLPF Architecture
 2. Parallel SLPF Architecture
 3. Parallel SBPF Architecture
