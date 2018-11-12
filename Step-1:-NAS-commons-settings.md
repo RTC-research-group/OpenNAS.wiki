@@ -27,7 +27,7 @@ This parameter is used to generate the constraints file correctly (according to 
 ## NAS clock frequency
 
 * Depend on your target FPGA-based board.
-** AERNODE: **50 MHz**.
-** ZTEX: **48 MHz**.
-** SOCDOCK: **100 MHz**.
-** OTHER: unknown. The user **MUST** set this parameter properly. Otherwise, the NAS could not work as expected.
+* AERNODE: **50 MHz**.
+* ZTEX: **48 MHz**.
+* SOCDOCK: **100 MHz**.
+* OTHER: unknown. The user **MUST** set this parameter properly. Otherwise, the NAS could not work as expected.
