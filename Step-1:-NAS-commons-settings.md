@@ -24,7 +24,7 @@ This parameter indicates if the NAS has either one or two "ears". For some appli
 
 ## NAS number of frequency channels
 
-
+This parameter establishes in how many frequencies channels the NAS will decompose the input audio signal, inspired in how the human cochlea works. The maximum number of frequencies channels will depend on the resources that your target board has.
 
 * Minimum: 2.
 * Maximum: 512.
@@ -32,7 +32,7 @@ This parameter indicates if the NAS has either one or two "ears". For some appli
 
 ## NAS clock frequency
 
-Depend on your target FPGA-based board.
+Depend on your target FPGA-based board. Take care with this parameter, because even if it is set wrong, the NAS will work, but the output will not be correct.
 
 * AERNODE: **50 MHz**.
 * ZTEX: **48 MHz**.
