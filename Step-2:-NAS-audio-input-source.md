@@ -19,15 +19,15 @@ The AC'97 codec is mounted on a Virtex5-based board which was used at the beginn
 
 ### Audio input
 
-1. Line-in: to select the stereo line-in connector.
-2. Mic-in: to select the stereo microphone connector. Then, you can use two microphones as ears.
+1. **Line-in**: to select the stereo line-in connector.
+2. **Mic-in**: to select the stereo microphone connector. Then, you can use two microphones as ears.
 
 ### Select Spikes Generator Settings
 
-* Spikes Gen bits: the number of bits of the Synthetic Spike Generator block output signal.
-* Spikes Gen Clock Div: the clock divisor to generate a new clock which governs the output spikes from the Synthetic Spike Generator.
-* KspikesGen (GSpk./S): 
-* Max Spike Rate: (KSpk./s): 
+* **Spikes Gen bits**: the number of bits of the Synthetic Spike Generator block output signal.
+* **Spikes Gen Clock Div**: the clock divisor to generate a new clock which governs the output spikes from the Synthetic Spike Generator.
+* **KspikesGen (GSpk./S)**: 
+* **Max Spike Rate: (KSpk./s)**: 
 
 ## I2S Audio ADC
 
@@ -35,27 +35,27 @@ PDM microphones - Line-in input audio board
 
 ### Select Spikes Generator Settings
 
-* Spikes Gen bits:
-* Spikes Gen Clock Div:
-* KspikesGen (GSpk./S):
-* Max Spike Rate: (KSpk./s):
+* **Spikes Gen bits**: the number of bits of the Synthetic Spike Generator block output signal.
+* **Spikes Gen Clock Div**: the clock divisor to generate a new clock which governs the output spikes from the Synthetic Spike Generator.
+* **KspikesGen (GSpk./S)**:
+* **Max Spike Rate: (KSpk./s)**:
 
 ## PDM microphones
 
 ### PDM settings
 
-* System Clock (MHz):
-* PDM Clock Div:
-* PDM Clock (MHz):
+* **System Clock (MHz)**:
+* **PDM Clock Div**:
+* **PDM Clock (MHz)**:
 
 ### Anti-Offset SHPF Settings
 
-* Cutt-off Freq. (Hz):
+* **Cutt-off Freq. (Hz)**:
 
 ### Anti-Aliasing SLPF Settings
 
-* Cut-off Freq. (Hz):
-* Gain (dB):
+* **Cut-off Freq. (Hz)**:
+*** Gain (dB)**:
 
 ## I2S Audio ADC + PDM microphones
 
