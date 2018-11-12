@@ -6,17 +6,17 @@
 
 This parameter is used to generate the constraints file correctly (according to the board's resources and its characteristics) and to set the Clock Freq. parameter automatically.  When "OTHER" option is selected, a constraints file is generated, including the signals but without any pin assignment. The user can modify this file after to complete the pin assignment with its board specification.
 
-1. AERNODE: to deploy the NAS into the [AER-Node board](http://www.t-cober.es/pdf/neuromorphicproducts.pdf).
-2. ZTEX: to deploy the NAS into the ZTEX 2.13 board.
-3. SOCDOCK: to deploy the NAS into the [SOCDOCK board](http://www.t-cober.es/pdf/neuromorphicproducts.pdf).
-4. OTHER: not specified boards.
+1. **AERNODE**: to deploy the NAS into the [AER-Node board](http://www.t-cober.es/pdf/neuromorphicproducts.pdf).
+2. **ZTEX**: to deploy the NAS into the ZTEX 2.13 board.
+3. **SOCDOCK**: to deploy the NAS into the [SOCDOCK board](http://www.t-cober.es/pdf/neuromorphicproducts.pdf).
+4. **OTHER**: not specified boards.
 
 ## NAS type
 
 
 
-1. MONO: to generate a monaural NAS. In this case, the left ear is used.
-2. STEREO: to generate a binaural NAS.
+1. **MONO**: to generate a monaural NAS. In this case, the left ear is used.
+2. **STEREO**: to generate a binaural NAS.
 
 ## NAS number of frequency channels
 
@@ -27,7 +27,7 @@ This parameter is used to generate the constraints file correctly (according to 
 ## NAS clock frequency
 
 * Depend on your target FPGA-based board.
-1. AERNODE: 50 MHz.
-2. ZTEX: 48 MHz.
-3. SOCDOCK: 100 MHz.
-4. OTHER: unknown. The user **MUST** set this parameter properly. Otherwise, the NAS could not work as expected.
+** AERNODE: **50 MHz**.
+** ZTEX: **48 MHz**.
+** SOCDOCK: **100 MHz**.
+** OTHER: unknown. The user **MUST** set this parameter properly. Otherwise, the NAS could not work as expected.
