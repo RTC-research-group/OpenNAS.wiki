@@ -1,6 +1,6 @@
 # Summary
 
-In the second step of the OpenNAS wizard, the user can select the input audio source interface. For each input audio source, a set of parameters related to the input interface can be set by the user.
+In the second step of the OpenNAS wizard, the user can select the input audio source interface. For each input audio source, a set of parameters related to the input interface can be set by the user. Some audio acknowledgments could be required to set the parameters according to the user's needs.
 
 ![OpenNAS wizard step 2 screen](https://github.com/RTC-research-group/OpenNAS/blob/master/OpenNAS/Wiki_files/Images/Img_OpenNAS_Step2.png)
 
