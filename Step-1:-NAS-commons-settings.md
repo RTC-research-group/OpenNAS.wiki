@@ -1,5 +1,9 @@
 # Summary
 
+The step 1 of the OpenNAS wizard allows the user to select the target FPGA-based board in which the NAS will be deployed, as well as the basics options like the number of frequency channels in which the sound will decompose and the number of "ears".
+
+![OpenNAS wizard step 1 screen](https://github.com/RTC-research-group/OpenNAS/blob/master/OpenNAS/Wiki_files/Images/Img_OpenNAS_Step1.png)
+
 # NAS Commons Settings
 
 ## NAS chip
