@@ -24,9 +24,11 @@
 
 ### SBPF Output Att. (dB)
 
-### Target Mid Frequencies (Hz)
+### Target Mid Frequencies(Hz) table
 
-### SLPF Cut-off Frequencies (Hz)
+### SLPF Cut-off Frequencies(Hz) table
+
+### SBPF Attenuation(dB) table
 
 ***
 
@@ -46,9 +48,11 @@
 
 ### SBPF Output Att. (dB)
 
-### Target Mid Frequencies (Hz)
+### Target Mid Frequencies(Hz) table
 
-### SLPF Cut-off Frequencies (Hz)
+### SLPF Cut-off Frequencies(Hz) table
+
+### SBPF Attenuation(dB) table
 
 ***
 
@@ -66,8 +70,12 @@
 
 ### Stop Freq. (Hz)
 
+### SBPF Q factor
+
 ### SBPF Output Att. (dB)
 
-### Target Mid Frequencies (Hz)
+### Target Mid Frequencies(Hz) table
 
-### SLPF Cut-off Frequencies (Hz)
+### SBPF Q Factor table
+
+### SBPF Attenuation(dB) table
