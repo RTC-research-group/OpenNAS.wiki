@@ -42,7 +42,8 @@ The stop frequency in which the audio input signal is going to decompose. This p
 
 ### SBPF Output Att. (dB)
 
-By changing this parameter, the number of output spikes from the spike-based band-pass filter can be controlled. Note that this attenuation value is shared by the filters bank. Then, each SBPF will have the same output attenuation. **By default, the output attenuation value is -12 (in dB). For speech recognition, we recommend setting this parameter to -36.**
+By changing this parameter, the number of output spikes from the spike-based band-pass filter can be controlled. Note that this attenuation value is shared by the filters bank. Then, each SBPF will have the same output attenuation. **By default, the output attenuation value is -12 (in dB)**. 
+For speech recognition, we recommend to decrease the gain by setting this parameter to -36.
 
 * -12.
 
