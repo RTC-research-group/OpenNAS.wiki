@@ -32,13 +32,13 @@ This parameter can not be changed by the user. Its value is shown just to rememb
 
 The start frequency in which the audio input signal is going to decompose. This parameter establishes the middle frequency of the first SBPF. **By default, this parameter is set to 20 Hz**, where human audible sounds range starts approximately. But it could start at 1 Hz.
 
-* 1 Hz to ...
+* 20 Hz.
 
 ### Stop Freq. (Hz)
 
 The stop frequency in which the audio input signal is going to decompose. This parameter establishes the middle frequency of the last SBPF. **By default, this parameter is set to 22 KHz**, where human audible sound range ends approximately, although it could finish as higher as you need. However, **you must consider the Start Freq. value to set the Stop Freq value.**
 
-* 1 Hz to ...
+* 22 KHz.
 
 ### SBPF Output Att. (dB)
 
@@ -49,9 +49,15 @@ For speech recognition, we recommend to decrease the gain by setting this parame
 
 ### Target Mid Frequencies(Hz) table
 
+On this table, a summary of the middle frequency of each SBPF filter is shown. Each middle frequency has been calculated by taking into account the Start frequency, the Stop frequency and the number of frequency channels.
+
 ### SLPF Cut-off Frequencies(Hz) table
 
+On this table, a summary of the cut-off frequency of each SLPF filter is shown. Each cut-off frequency has been calculated by taking into account the Start frequency, the Stop frequency and the number of frequency channels, such that those frequencies make possible to obtain the desired band-pass filter's middle frequency.
+
 ### SBPF Attenuation(dB) table
+
+On this table, a summary of the output attenuation of each SBPF filter is shown. Each middle frequency has been calculated by taking into account the Start frequency, the Stop frequency and the number of frequency channels.
 
 ***
 
