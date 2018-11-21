@@ -6,22 +6,74 @@
 2. Parallel SLPF Architecture
 3. Parallel SBPF Architecture
 
-## SLPF Filter order
+
+***
+
+
+## Cascade SLPF Architecture
+
+### SLPF Filter order
 
 1. Order 2
 
-## Number of Channels
+### Number of Channels
 
 * From 0 to 1024
 
-## Start Freq. (Hz)
+### Start Freq. (Hz)
 
-## Stop Freq. (Hz)
+### Stop Freq. (Hz)
 
-## SBPF Q Factor
+### SBPF Output Att. (dB)
 
-## SBPF Output Att. (dB)
+### Target Mid Frequencies (Hz)
 
-## Target Mid Frequencies (Hz)
+### SLPF Cut-off Frequencies (Hz)
 
-## SLPF Cut-off Frequencies (Hz)
+
+***
+
+
+## Parallel SLPF Architecture
+
+### SLPF Filter order
+
+1. Order 2
+
+### Number of Channels
+
+* From 0 to 1024
+
+### Start Freq. (Hz)
+
+### Stop Freq. (Hz)
+
+### SBPF Output Att. (dB)
+
+### Target Mid Frequencies (Hz)
+
+### SLPF Cut-off Frequencies (Hz)
+
+
+***
+
+
+## Parallel SBPF Architecture
+
+### SLPF Filter order
+
+1. Order 2
+
+### Number of Channels
+
+* From 0 to 1024
+
+### Start Freq. (Hz)
+
+### Stop Freq. (Hz)
+
+### SBPF Output Att. (dB)
+
+### Target Mid Frequencies (Hz)
+
+### SLPF Cut-off Frequencies (Hz)
