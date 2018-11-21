@@ -6,11 +6,9 @@
 2. Parallel SLPF Architecture
 3. Parallel SBPF Architecture
 
-
 ***
 
-
-## 1. Cascade SLPF Architecture
+## Cascade SLPF Architecture
 
 ### SLPF Filter order
 
@@ -30,11 +28,9 @@
 
 ### SLPF Cut-off Frequencies (Hz)
 
-
 ***
 
-
-## 2. Parallel SLPF Architecture
+## Parallel SLPF Architecture
 
 ### SLPF Filter order
 
@@ -54,11 +50,9 @@
 
 ### SLPF Cut-off Frequencies (Hz)
 
-
 ***
 
-
-## 3. Parallel SBPF Architecture
+## Parallel SBPF Architecture
 
 ### SLPF Filter order
 
