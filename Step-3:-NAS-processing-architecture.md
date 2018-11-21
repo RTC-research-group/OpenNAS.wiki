@@ -10,7 +10,7 @@
 ***
 
 
-## Cascade SLPF Architecture
+## 1. Cascade SLPF Architecture
 
 ### SLPF Filter order
 
@@ -34,7 +34,7 @@
 ***
 
 
-## Parallel SLPF Architecture
+## 2. Parallel SLPF Architecture
 
 ### SLPF Filter order
 
@@ -58,7 +58,7 @@
 ***
 
 
-## Parallel SBPF Architecture
+## 3. Parallel SBPF Architecture
 
 ### SLPF Filter order
 
