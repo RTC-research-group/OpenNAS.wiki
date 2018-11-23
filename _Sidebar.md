@@ -1,6 +1,7 @@
 **Wiki**
 
 * [Home](https://github.com/RTC-research-group/OpenNAS/wiki)
+* [Glossary](https://github.com/RTC-research-group/OpenNAS/wiki/Glossary-of-Terms)
 
 **Getting Started on Windows**
 
