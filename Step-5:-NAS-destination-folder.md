@@ -10,7 +10,7 @@ The step 5 of the OpenNAS wizard allows the user to select the destination folde
 
 Although this is not mandatory, it is recommendable to create a folder hierarchy to separate the source files and the project files. And also it is recommendable to create this structure in a place with a short path.
 
-** Sources
-** Project
+* * Sources
+* * Project
 
 ## Select "Sources" folder
