@@ -6,9 +6,9 @@ Step 3 is the most important OpenNAS wizard step because the user has to select 
 
 The user can choose between three options:
 
-1. Cascade SLPF Architecture
-2. Parallel SLPF Architecture
-3. Parallel SBPF Architecture
+1. [Cascade SLPF Architecture](https://github.com/RTC-research-group/OpenNAS/wiki/Step-3:-NAS-processing-architecture#cascade-slpf-architecture-features)
+2. [Parallel SLPF Architecture](https://github.com/RTC-research-group/OpenNAS/wiki/Step-3:-NAS-processing-architecture#parallel-slpf-architecture-features)
+3. [Parallel SBPF Architecture](https://github.com/RTC-research-group/OpenNAS/wiki/Step-3:-NAS-processing-architecture#parallel-sbpf-architecture-features)
 
 Next, each architecture's features are listed and explained in detail.
 
