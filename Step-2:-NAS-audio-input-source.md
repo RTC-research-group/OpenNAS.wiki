@@ -8,10 +8,10 @@ In the second step of the OpenNAS wizard, the user can select the audio input so
 
 The NAS offers three different audio input interfaces and a combination between two of them. Here we show a list with the NAS audio input interface options:
 
-1. AC'97 Codec
-2. I2S Audio ADC
-3. PDM microphones
-4. I2S Audio ADC + PDM microphones
+1. [AC'97 Codec](https://github.com/RTC-research-group/OpenNAS/wiki/Step-2:-NAS-audio-input-source#ac97-codec)
+2. [I2S Audio ADC](https://github.com/RTC-research-group/OpenNAS/wiki/Step-2:-NAS-audio-input-source#i2s-audio-adc)
+3. [PDM microphones](https://github.com/RTC-research-group/OpenNAS/wiki/Step-2:-NAS-audio-input-source#pdm-microphones)
+4. [I2S Audio ADC + PDM microphones](https://github.com/RTC-research-group/OpenNAS/wiki/Step-2:-NAS-audio-input-source#i2s-audio-adc--pdm-microphones)
 
 ## AC'97 Codec
 
