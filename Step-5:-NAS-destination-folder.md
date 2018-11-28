@@ -18,4 +18,12 @@ This way, if the current directory is C:\, we should have the following hierarch
 
 ## Select "Sources" folder
 
-By clicking on the "Browse Folder" button, navigate to C:\NAS_PDM_64ch_cas_aer and, once there, select "Sources" folder. Click on the "Ok" button. In the path textbox, you will see the absolute path of the destination folder. To finish the OpenNAS wizard, click on the "Finish" button to generate and copy the files. If the process success, a new message window will appear with the text "OpenN@s successfully generated". If not, a warning message will appear with the error. 
+By clicking on the "Browse Folder" button, navigate to 
+
+C:\NAS_PDM_64ch_cas_aer 
+
+Once there, select "Sources" folder. Click on the "Ok" button. In the path textbox, you will see the absolute path of the destination folder:
+
+C:\NAS_PDM_64ch_cas_aer\Sources
+
+To finish the OpenNAS wizard, click on the **"Finish"** button to generate and copy the files. If the process success, a new message window will appear with the text "OpenN@s successfully generated". If not, a warning message will appear with the error. 
