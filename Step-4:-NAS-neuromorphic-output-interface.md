@@ -42,12 +42,21 @@ In the second tutorial, a Verilog file named "spinn_aer_if.v" is provided. That 
 
 ## SpiNNaker-AER Interface v2
 
-Version 2 of the AER-SpiNNaker interface allows a bidirectional communication between NAS and SpiNNaker. Then, applications that require to close the loop between the AER device and the SpiNNaker board must use this version. In this case, the [SpiNNaker spio](https://github.com/SpiNNakerManchester/spio) library was used and adapted to be able to run along with the NAS. Details about the original implementation can be found in the [AppNote 8](http://spinnakermanchester.github.io/docs/spinn-app-8.pdf) "Interfacing AER devices to SpiNNaker
+Version 2 of the AER-SpiNNaker interface allows a bidirectional communication between NAS and SpiNNaker. Then, applications that require to close the loop between the AER device and the SpiNNaker board must use this version. 
+
+In this case, the [SpiNNaker spio](https://github.com/SpiNNakerManchester/spio) library was used and adapted to be able to run along with the NAS. Details about the original implementation can be found in the [AppNote 8](http://spinnakermanchester.github.io/docs/spinn-app-8.pdf) "Interfacing AER devices to SpiNNaker
 using an FPGA".
 
 An example could be a robot which follows a sound source. The input audio is processing by the NAS. The NAS output will be sent to the SpiNNaker board to be processed by an SNN. Finally, the classification output can be sent back to the FPGA where the NAS was deployed, controlling the robot's motors.
 
 ## SpiNNaker-AER Interface v1 + AER Interface
 
+The NAS output is connected at the same time to the AER interface and to the SpiNNaker interface. This way, the user can visualize what is the NAS output which is being sent to the SpiNNaker in real-time. Otherwise, either or to visualize the NAS output using jAER or to send the NAS output to SpiNNaker.
+
+C-element is required for this option. This means that in the output both ACK (from AER monitor and from SpiNNaker interface) are required. **Then, the NAS output event rate could decrease.**
+
 ## USB Interface
 
+AER events from the NAS output are directly sent through the USB connector. **This option is not available when AERNode board has been selected as NAS chip.**
+
+If the [AER Interface](https://github.com/RTC-research-group/OpenNAS/wiki/Step-4:-NAS-neuromorphic-output-interface#aer-interface) option has been selected, a specific purpose hardware is needed to monitor the AER events and send them to a computer. However, if your FPGA-based board has a USB connector, this output interface could work. **Note that more hardware configuration is needed to use this option.**
