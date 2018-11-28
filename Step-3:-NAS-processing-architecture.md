@@ -65,23 +65,46 @@ On this table, a summary of the output attenuation of each SBPF filter is shown.
 
 ### SLPF Filter order
 
-1. Order 2
+Order of the Spiking Low-Pass Filter.
+
+1. Order 2.
 
 ### Number of Channels
 
-* From 0 to 1024
+This parameter can not be changed by the user. Its value is shown just to remember to the user the number of frequency channels selected in step 2.
+
+* From 2 to 1024.
 
 ### Start Freq. (Hz)
 
+The start frequency in which the audio input signal is going to decompose. This parameter establishes the middle frequency of the first SBPF. **By default, this parameter is set to 20 Hz**, where human audible sounds range starts approximately. But it could start at 1 Hz.
+
+* 20 Hz.
+
 ### Stop Freq. (Hz)
+
+The stop frequency in which the audio input signal is going to decompose. This parameter establishes the middle frequency of the last SBPF. **By default, this parameter is set to 22 KHz**, where human audible sound range ends approximately, although it could finish as higher as you need. However, **you must consider the Start Freq. value to set the Stop Freq value.**
+
+* 22 KHz.
 
 ### SBPF Output Att. (dB)
 
+By changing this parameter, the number of output spikes from the spike-based band-pass filter can be controlled. Note that this attenuation value is shared by the filters bank. Then, each SBPF will have the same output attenuation. **By default, the output attenuation value is -12 (in dB)**. 
+For speech recognition, we recommend to decrease the gain by setting this parameter to -36.
+
+* -12.
+
 ### Target Mid Frequencies(Hz) table
+
+On this table, a summary of the middle frequency of each SBPF filter is shown. Each middle frequency has been calculated by taking into account the Start frequency, the Stop frequency and the number of frequency channels.
 
 ### SLPF Cut-off Frequencies(Hz) table
 
+On this table, a summary of the cut-off frequency of each SLPF filter is shown. Each cut-off frequency has been calculated by taking into account the Start frequency, the Stop frequency and the number of frequency channels, such that those frequencies make possible to obtain the desired band-pass filter's middle frequency.
+
 ### SBPF Attenuation(dB) table
+
+On this table, a summary of the output attenuation of each SBPF filter is shown. Each middle frequency has been calculated by taking into account the Start frequency, the Stop frequency and the number of frequency channels.
 
 ***
 
@@ -93,18 +116,42 @@ On this table, a summary of the output attenuation of each SBPF filter is shown.
 
 ### Number of Channels
 
-* From 0 to 1024
+This parameter can not be changed by the user. Its value is shown just to remember to the user the number of frequency channels selected in step 2.
 
+* From 2 to 1024.
 ### Start Freq. (Hz)
+
+The start frequency in which the audio input signal is going to decompose. This parameter establishes the middle frequency of the first SBPF. **By default, this parameter is set to 20 Hz**, where human audible sounds range starts approximately. But it could start at 1 Hz.
+
+* 20 Hz.
 
 ### Stop Freq. (Hz)
 
+The stop frequency in which the audio input signal is going to decompose. This parameter establishes the middle frequency of the last SBPF. **By default, this parameter is set to 22 KHz**, where human audible sound range ends approximately, although it could finish as higher as you need. However, **you must consider the Start Freq. value to set the Stop Freq value.**
+
+* 22 KHz.
+
 ### SBPF Q factor
+
+Filter Q factor.
+
+* 1.
 
 ### SBPF Output Att. (dB)
 
+By changing this parameter, the number of output spikes from the spike-based band-pass filter can be controlled. Note that this attenuation value is shared by the filters bank. Then, each SBPF will have the same output attenuation. **By default, the output attenuation value is -12 (in dB)**. 
+For speech recognition, we recommend to decrease the gain by setting this parameter to -36.
+
+* -12.
+
 ### Target Mid Frequencies(Hz) table
+
+On this table, a summary of the middle frequency of each SBPF filter is shown. Each middle frequency has been calculated by taking into account the Start frequency, the Stop frequency and the number of frequency channels.
 
 ### SBPF Q Factor table
 
+On this table, a summary of the filters' Q factor is shown.
+
 ### SBPF Attenuation(dB) table
+
+On this table, a summary of the output attenuation of each SBPF filter is shown. Each middle frequency has been calculated by taking into account the Start frequency, the Stop frequency and the number of frequency channels.
