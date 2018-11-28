@@ -38,16 +38,14 @@ OpenNAS offers the user the possibility to connect the NAS with the SpiNNaker bo
 
 For doing this, we followed [this](http://spinnakermanchester.github.io/docs/caviar_aer/) tutorial about how to interface CAVIAR AER boards with SpiNNaker, and also [this](http://spinnakermanchester.github.io/docs/fpga_aer/) tutorial in which explains how to interface AER devices with SpiNNaker.
 
-In the second tutorial, a Verilog file named "spinn_aer_if.v" is provided. That code has been adapted to make it compatible with the NAS design and to ensure the correct operation with the SpiNNaker board. In addition, the ExternalCochleaDevice class from the pyNN library has been modified to support the NAS. Follow the steps indicates [here](https://github.com/dgutierrezATC/NAS_SpiNNaker_interface) to download and configure the environment to work with the NAS and SpiNNaker in real time.
+In the second tutorial, a Verilog file named "spinn_aer_if.v" is provided. That code has been adapted to make it compatible with the NAS design and to ensure the correct operation with the SpiNNaker board. In addition, the ExternalCochleaDevice class from the pyNN library has been modified to support the NAS. Follow the steps indicated [here](https://github.com/dgutierrezATC/NAS_SpiNNaker_interface) to download and configure the environment to work with the NAS and SpiNNaker in real time.
 
 ## SpiNNaker-AER Interface v2
 
-OpenNAS offers the user the possibility to connect the NAS with the SpiNNaker board (either SpiNN-3 or SpiNN-5) and to send the NAS' output spikes to an SNN deployed on SpiNNaker in real-time. Version 2 allows a bidirectional communication between NAS and SpiNNaker.
+Version 2 of the AER-SpiNNaker interface allows a bidirectional communication between NAS and SpiNNaker. Then, applications that require to close the loop between the AER device and the SpiNNaker board must use this version. In this case, the [SpiNNaker spio](https://github.com/SpiNNakerManchester/spio) library was used and adapted to be able to run along with the NAS. Details about the original implementation can be found in the [AppNote 8](http://spinnakermanchester.github.io/docs/spinn-app-8.pdf) "Interfacing AER devices to SpiNNaker
+using an FPGA".
 
-[SpiNNaker spio](https://github.com/SpiNNakerManchester/spio)
-[AppNote 8](http://spinnakermanchester.github.io/docs/spinn-app-8.pdf) "Interfacing AER devices to SpiNNaker
-using an FPGA" by Luis Plana.
-
+An example could be a robot which follows a sound source. The input audio is processing by the NAS. The NAS output will be sent to the SpiNNaker board to be processed by an SNN. Finally, the classification output can be sent back to the FPGA where the NAS was deployed, controlling the robot's motors.
 
 ## SpiNNaker-AER Interface v1 + AER Interface
 
