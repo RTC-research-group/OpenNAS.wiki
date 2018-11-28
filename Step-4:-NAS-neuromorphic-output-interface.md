@@ -6,11 +6,15 @@ To finish the NAS configuration, the output interface can be selected in step 4.
 
 # Neuromorphic Output Interface
 
-1. AER Interface
-2. SpiNNaker-AER Interface v1
-3. SpiNNaker-AER Interface v2
-4. SpiNNaker-AER Interface v1 + AER Interface
-5. USB Interface
+1. [AER Interface](https://github.com/RTC-research-group/OpenNAS/wiki/Step-4:-NAS-neuromorphic-output-interface#aer-interface)
+
+2. [SpiNNaker-AER Interface v1](https://github.com/RTC-research-group/OpenNAS/wiki/Step-4:-NAS-neuromorphic-output-interface#spinnaker-aer-interface-v1)
+
+3. [SpiNNaker-AER Interface v2](https://github.com/RTC-research-group/OpenNAS/wiki/Step-4:-NAS-neuromorphic-output-interface#spinnaker-aer-interface-v2)
+
+4. [SpiNNaker-AER Interface v1 + AER Interface](https://github.com/RTC-research-group/OpenNAS/wiki/Step-4:-NAS-neuromorphic-output-interface#spinnaker-aer-interface-v1--aer-interface)
+
+5. [USB Interface](https://github.com/RTC-research-group/OpenNAS/wiki/Step-4:-NAS-neuromorphic-output-interface#usb-interface)
 
 ## AER Interface
 
@@ -18,19 +22,26 @@ By default, the AER interface is selected. This is because the AER protocol is s
 
 ### Spikes Distributed Monitor
 
-* Spikes to monitor: 
-* Spikes FIFO Bits: 
-* AER FIFO Bits: 
-* Total Bits:  
+* Spikes to monitor: **this parameter cannot be changed**. Its value is calculated as the product of the number of frequency channels, the output events polarity (POSITIVE = NEGATIVE = 1; MERGED = 2) and if the NAS is MONO (1) or STEREO (2). In this case, 64 frequency channels * STEREO * POLARITY = 64 * 2 * 2 = 256.
 
+* Spikes FIFO Bits: size of the FIFO in which out NAS spikes will be written. 
+
+* AER FIFO Bits: size of the FIFO in which out AER events will be written. 
+
+* Total Bits: **this parameter cannot be changed**. Its value depends on the values specified in the above parameters.
 
 To visualize the NAS' output in real-time, or to perform some recordings, it will need to select as NAS output the AER interface along with a specific software tool which allows us to get the output AER events from the NAS and plot them in a specific format. The most popular software tool for that purpose is [jAER](https://github.com/RTC-research-group/jaer). After recordings, the user can use the [NAVIS tool](https://github.com/RTC-research-group/NAVIS-Tool) to analyze the samples files obtained from the NAS output, due to that software has been specifically developed for this purpose.
 
-
-
 ## SpiNNaker-AER Interface v1
 
+[here](http://spinnakermanchester.github.io/docs/caviar_aer/)
+[here](http://spinnakermanchester.github.io/docs/fpga_aer/)
+
 ## SpiNNaker-AER Interface v2
+
+[AppNote 8](http://spinnakermanchester.github.io/docs/spinn-app-8.pdf) "Interfacing AER devices to SpiNNaker
+using an FPGA" by Luis Plana.
+[SpiNNaker spio](https://github.com/SpiNNakerManchester/spio)
 
 ## SpiNNaker-AER Interface v1 + AER Interface
 
