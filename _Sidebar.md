@@ -18,3 +18,4 @@
 * [Step 4: NAS neuromorphic output interface](https://github.com/RTC-research-group/OpenNAS/wiki/Step-4:-NAS-neuromorphic-output-interface)
 * [Step 5: NAS destination folder](https://github.com/RTC-research-group/OpenNAS/wiki/Step-5:-NAS-destination-folder)
 
+**What's next?**
