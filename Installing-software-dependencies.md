@@ -2,8 +2,9 @@
 
 ## Microsoft Windows
 
-Since the OpenNAS software has been developed by using Microsoft software tools, a Microsoft Windows OS installation is required to run the OpenNAS (version 7 or latest). If you are not a Microsoft Windows user, a Virtual Machine could be useful to you.
-In addition, some features of the OpenNAS software requires to have installed a specific framework version.
+Since the OpenNAS software has been developed using Microsoft software tools, a Microsoft Windows OS installation is required to run the OpenNAS (version 7 or latest). If you are not a Microsoft Windows user, a Virtual Machine could be useful to you.
+
+The following software is needed to run OpenNAS properly:
 
 * **Microsft Windows OS**: Windows 7, 8 or 10. Windows XP is not supported.
 
