@@ -2,7 +2,7 @@
 
 ## Prerequisites
 
-* **What about people who uses a Linux distribution?**: we are working on to develop a Python version of OpenNAS 👍 
+* **What about people who uses a Linux distribution?**: we are working on developing a Python version of OpenNAS 👍 
 
 ## OpenNAS application
 
