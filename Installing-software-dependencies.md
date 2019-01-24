@@ -14,13 +14,13 @@ The following software is needed to run OpenNAS properly:
 
 ## Microsoft Windows
 
-To contribute to OpenNAS project development, and due to the Microsoft Visual Studio Community was used to implement the OpenNAS software, you will need to download and install the Visual Studio Community.
+To contribute to the OpenNAS project development you will need to download and install the Visual Studio Community since it was the IDE that was used to develop OpenNAS.
 
-* **Microsoft Visual Studio Community**: Version 2015 or latest. Click [here](https://visualstudio.microsoft.com/es/vs/community/) to go to Visual Studio website. Once there, the user just needs to click on "Download VS Community 2017" and to install it. If you prefer an older version of the Visual Studio Community, please click [here](https://visualstudio.microsoft.com/es/vs/older-downloads/) to go to "Visual Studio Older Versions" website. 
+* **Microsoft Visual Studio Community**: Version 2015 or latest. Click [here](https://visualstudio.microsoft.com/es/vs/community/) to go to the Visual Studio website. Once there, click on "Download VS Community 2017" and install it. If you prefer an older version of the Visual Studio Community, please click [here](https://visualstudio.microsoft.com/es/vs/older-downloads/) to go to "Visual Studio Older Versions" website. 
 
 ## FPGA tools
 
-One of the main advantage that OpenNAS provides us is the capability to automatically generate the NAS VHDL files in which parameters' values set by the user through the wizard have been updated. When generated, the NAS design has to be synthesized and implemented according to a target FPGA chip. The final result after those steps is the generation of a new file which is ready to be loaded into the FPGA-based board. To carry out this process, a specific toolset provided by the FPGA chip manufacturer is required. In our case, Xilinx FPGA chips have been selected. But we are working to provide support to Intel FPGA chips.
+One of the main advantages that OpenNAS provides is the capability of automatically generating the NAS VHDL files with the NAS configuration and architecture that the user selected throughout the process and the different steps of the wizard. When generated, the NAS design has to be synthesized and implemented according to a target FPGA chip. The final result after those steps is the generation of a new file which is ready to be loaded into the FPGA-based board. To carry out this process, a specific toolset provided by the FPGA chip manufacturer is required. In our case, Xilinx FPGA chips have been selected. But we are working to provide support to Intel FPGA chips.
 
 ### Xilinx tools
 
