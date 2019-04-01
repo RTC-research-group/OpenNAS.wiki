@@ -19,4 +19,4 @@
 * [Step 5: NAS destination folder](https://github.com/RTC-research-group/OpenNAS/wiki/Step-5:-NAS-destination-folder)
 
 **What's next?**
-* [Using NAS on an FPGA](https://github.com/RTC-research-group/OpenNAS/wiki/Using-NAS-on-an-FPGA)
+* [Using NAS in an FPGA](https://github.com/RTC-research-group/OpenNAS/wiki/Using-NAS-in-an-FPGA)
