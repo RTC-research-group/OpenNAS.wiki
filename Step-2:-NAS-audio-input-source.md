@@ -52,12 +52,12 @@ Pulse Density Modulation (PDM) MEMS microphones.
 
 ### Anti-Offset SHPF Settings
 
-* **Cutt-off Freq. (Hz)**:
+* **Cutt-off Freq. (Hz)**: cut-off frequency of the SHPF filter (Spiking High-Pass Filter) used in the PDM input preprocessing step.
 
 ### Anti-Aliasing SLPF Settings
 
-* **Cut-off Freq. (Hz)**:
-* **Gain (dB)**:
+* **Cut-off Freq. (Hz)**: anti-aliasing SLPF cut-off frequency. This filter takes the SHPF output as input.
+* **Gain (dB)**: the gain of the anti-aliasing SLPF.
 
 ## I2S Audio ADC + PDM microphones
 
