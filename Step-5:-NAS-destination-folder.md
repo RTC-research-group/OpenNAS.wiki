@@ -29,4 +29,4 @@ C:\destination_folder_name
 
 To finish the OpenNAS wizard, click on the **"Finish"** button to generate and copy the files. If the process success, a new message window will appear with the text "OpenN@s successfully generated". If not, a warning message will appear with the error. 
 
-** It is recommendable to set the destination_folder_name to a  name. For example, if you generate a stereo NAS, with 64 frequency channels, using PDM microphones as input, a cascade architecture of the filter bank, and the AER monitor as an output interface, we recommend naming the folder as "NAS_PDM_64ch_cas_aer".**
+**It is recommendable to set the destination_folder_name to a  name. For example, if you generate a stereo NAS, with 64 frequency channels, using PDM microphones as input, a cascade architecture of the filter bank, and the AER monitor as an output interface, we recommend naming the folder as "NAS_PDM_64ch_cas_aer".**
