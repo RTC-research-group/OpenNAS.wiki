@@ -1,0 +1,1 @@
+![RTC logo](https://github.com/RTC-research-group/OpenNAS/blob/master/OpenNAS/Wiki_files/Images/Img_RTC_logo.png)
