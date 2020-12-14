@@ -10,3 +10,4 @@ OpenNAS is an open-source VHDL-based Neuromorphic Auditory Sensor (NAS) code gen
 * [Juan Pedro Dominguez-Morales](https://scholar.google.es/citations?user=ZOgB__gAAAAJ&hl=es)
 * [Daniel Gutierrez-Galan](https://scholar.google.es/citations?user=cCn1rQUAAAAJ&hl=es)
 * [Alejandro Linares-Barranco](https://scholar.google.es/citations?user=oihgDkoAAAAJ&hl=es)
+* [Gabriel Jimenez-Moreno](https://scholar.google.com/citations?user=TaixTSIAAAAJ&hl=es&oi=ao)
