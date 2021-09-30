@@ -36,9 +36,9 @@ However, if you have successfully tried OpenNAS in any other device that does no
 
 For running the .tcl script to generate the .bit file automatically, please follow the next steps:
 
-1. Open "ISE Design Suite 32/64 Bit Command Prompt".
+1. Open "ISE Design Suite 32/64 Bit Command Prompt" or "Vivado 20xx Tcl Shell".
 2. Change the directory to the folder that contains the .tcl file.
-3. Then, type: `xtclsh file_name.tcl`.
+3. Then, type: `xtclsh file_name.tcl` (when using ISE) or `source file_name.tcl` (when using Vivado).
 4. Wait until the message "Programming File was generated successfully" appears.
 
 Then, follow this tutorial to load the NAS bitfile in an FPGA:
